@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP Muhammadiyah Tanjung - Profil Sekolah</title>
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        muhammadiyah: {
+                            DEFAULT: '#006B3C',
+                            dark: '#00502D',
+                            light: '#0D8A52',
+                            soft: '#EBF5F0'
+                        },
+                        emas: {
+                            DEFAULT: '#F5B700',
+                            hover: '#DDA500',
+                            soft: '#FFF8E1'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-18 py-3">
+                <a href="#beranda" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-muhammadiyah text-emas flex items-center justify-center shadow-sm">
+                        <i class="fa-solid fa-sun text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="block font-heading font-bold text-muhammadiyah text-base leading-tight">SMP Muhammadiyah</span>
+                        <span class="block text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Tanjung</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+                    <a href="#beranda" class="hover:text-muhammadiyah transition-colors">Beranda</a>
+                    <a href="#profil" class="hover:text-muhammadiyah transition-colors">Profil</a>
+                    <a href="#program" class="hover:text-muhammadiyah transition-colors">Program</a>
+                    <a href="#kontak" class="hover:text-muhammadiyah transition-colors">Kontak</a>
+                </nav>
+
+                <div class="flex items-center gap-2">
+                    <a href="https://forms.gle/GANTI_LINK_PPDB_ANDA" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-emas hover:bg-emas-hover text-slate-900 font-heading font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm transition-colors">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span>Daftar PPDB</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Buka menu" class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1 text-sm font-medium">
+            <a href="#beranda" class="block px-3 py-2.5 rounded-lg hover:bg-muhammadiyah-soft hover:text-muhammadiyah">Beranda</a>
+            <a href="#profil" class="block px-3 py-2.5 rounded-lg hover:bg-muhammadiyah-soft hover:text-muhammadiyah">Profil</a>
+            <a href="#program" class="block px-3 py-2.5 rounded-lg hover:bg-muhammadiyah-soft hover:text-muhammadiyah">Program</a>
+            <a href="#kontak" class="block px-3 py-2.5 rounded-lg hover:bg-muhammadiyah-soft hover:text-muhammadiyah">Kontak</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="beranda" class="bg-gradient-to-br from-muhammadiyah-dark via-muhammadiyah to-muhammadiyah-light text-white py-16 lg:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 bg-white/15 border border-white/20 text-emas text-xs font-semibold px-3.5 py-1.5 rounded-full mb-5">
+                        <i class="fa-solid fa-award"></i>
+                        <span>Terakreditasi A • Sekolah Islam Berkemajuan</span>
+                    </span>
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight mb-4">
+                        Mewujudkan Generasi <span class="text-emas">Islami, Cerdas,</span> dan Berkemajuan
+                    </h1>
+                    <p class="text-emerald-50 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-7">
+                        SMP Muhammadiyah Tanjung membina peserta didik berakhlak mulia, unggul dalam prestasi, dan berwawasan digital berlandaskan nilai Al-Islam dan Kemuhammadiyahan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                        <a href="https://forms.gle/GANTI_LINK_PPDB_ANDA" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 bg-emas hover:bg-emas-hover text-slate-900 font-heading font-bold px-6 py-3.5 rounded-xl shadow-md transition-colors">
+                            <i class="fa-solid fa-file-signature"></i>
+                            <span>Buka Formulir PPDB</span>
+                        </a>
+                        <a href="https://wa.me/6281234567890?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20info%20SMP%20Muhammadiyah%20Tanjung." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-heading font-semibold px-6 py-3.5 rounded-xl transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Tanya Admin WA</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20 bg-muhammadiyah-dark">
+                        <img src="https://placehold.co/600x420/00502D/F5B700?text=SMP+Muhammadiyah+Tanjung"
+                             alt="Gedung SMP Muhammadiyah Tanjung"
+                             class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROFIL & SAMBUTAN ==================== -->
+    <section id="profil" class="py-16 lg:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-muhammadiyah font-semibold text-xs uppercase tracking-widest">Profil Sekolah</span>
+                <h2 class="font-heading font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Sambutan, Visi & Misi</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start mb-10">
+                <div class="lg:col-span-4 bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                    <img src="https://placehold.co/320x360/006B3C/FFFFFF?text=Kepala+Sekolah"
+                         alt="Kepala Sekolah SMP Muhammadiyah Tanjung"
+                         class="w-48 h-auto rounded-2xl mx-auto mb-4 object-cover shadow-sm">
+                    <h3 class="font-heading font-bold text-slate-900 text-base">H. Ahmad Fauzi, S.Pd.I., M.Pd.</h3>
+                    <p class="text-xs text-muhammadiyah font-medium mt-0.5">Kepala SMP Muhammadiyah Tanjung</p>
+                </div>
+
+                <div class="lg:col-span-8 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100">
+                    <p class="text-muhammadiyah font-semibold text-sm mb-2">Assalamu’alaikum Warahmatullahi Wabarakatuh,</p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                        Selamat datang di laman profil resmi <strong>SMP Muhammadiyah Tanjung</strong>. Kami berkomitmen mendampingi peserta didik bertumbuh dalam keimanan, akhlak mulia, literasi digital, serta kemandirian melalui pembiasaan ibadah dan kegiatan kepanduan.
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Untuk pendaftaran peserta didik baru maupun informasi berkas administrasi, silakan gunakan tautan formulir resmi atau hubungi nomor layanan sekolah.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 rounded-2xl p-7 border-t-4 border-muhammadiyah">
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mb-3">Visi</h3>
+                    <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed">
+                        "Terwujudnya peserta didik yang beriman, bertakwa, berakhlak mulia, unggul dalam prestasi, menguasai IPTEK, serta berwawasan lingkungan dan berkemajuan."
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-7 border-t-4 border-emas">
+                    <h3 class="font-heading font-bold text-xl text-slate-900 mb-3">Misi</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-muhammadiyah mt-1"></i>
+                            <span>Menanamkan nilai Al-Islam dan Kemuhammadiyahan dalam keseharian.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-muhammadiyah mt-1"></i>
+                            <span>Menyelenggarakan pembelajaran aktif dan adaptif terhadap teknologi.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-muhammadiyah mt-1"></i>
+                            <span>Membina potensi siswa melalui Tahfidz dan ekstrakurikuler khas.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROGRAM & EKSTRAKURIKULER ==================== -->
+    <section id="program" class="py-16 lg:py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-muhammadiyah font-semibold text-xs uppercase tracking-widest">Pembinaan</span>
+                <h2 class="font-heading font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Program Unggulan & Ekstrakurikuler</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-muhammadiyah text-emas flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-book-quran"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Tahfidz Al-Qur'an</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Bimbingan hafalan dan muraja'ah bertahap sesuai kemampuan siswa.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-muhammadiyah text-emas flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Literasi Digital</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Pengenalan komputasi dasar, etika bermedia, dan pemanfaatan media belajar.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-muhammadiyah text-emas flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-hands-praying"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Pembiasaan Ibadah</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Sholat berjamaah, tadarus pagi, dan budaya 5S di lingkungan sekolah.</p>
+                </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-xl p-5 border border-slate-100">
+                    <h4 class="font-heading font-bold text-slate-900 text-sm">Hizbul Wathan (HW)</h4>
+                    <p class="text-xs text-slate-600 mt-1">Kepanduan Muhammadiyah.</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slate-100">
+                    <h4 class="font-heading font-bold text-slate-900 text-sm">Tapak Suci Putera</h4>
+                    <p class="text-xs text-slate-600 mt-1">Seni bela diri pencak silat.</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slate-100">
+                    <h4 class="font-heading font-bold text-slate-900 text-sm">IPM</h4>
+                    <p class="text-xs text-slate-600 mt-1">Organisasi & kepemimpinan pelajar.</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slate-100">
+                    <h4 class="font-heading font-bold text-slate-900 text-sm">Sains & Robotika</h4>
+                    <p class="text-xs text-slate-600 mt-1">Eksperimen dan kompetisi sains.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KARTU PPDB (LINK EKSTERNAL) ==================== -->
+    <section class="py-14 bg-muhammadiyah text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl mb-3">Pendaftaran Peserta Didik Baru (PPDB)</h2>
+            <p class="text-emerald-100 text-sm sm:text-base mb-6 max-w-2xl mx-auto">
+                Pengisian formulir dan rekap data pendaftaran dikelola melalui Google Form resmi agar data tersimpan aman dan mudah dicek oleh panitia.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <a href="https://forms.gle/GANTI_LINK_PPDB_ANDA" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 bg-emas hover:bg-emas-hover text-slate-900 font-heading font-bold px-7 py-3.5 rounded-xl shadow-lg transition-colors">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Isi Formulir PPDB (Google Form)</span>
+                </a>
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-heading font-semibold px-6 py-3.5 rounded-xl transition-colors">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Konfirmasi WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER & KONTAK ==================== -->
+    <footer id="kontak" class="bg-slate-900 text-slate-300 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 pb-8 border-b border-slate-800 text-sm">
+                <div>
+                    <h3 class="font-heading font-bold text-white text-base mb-2">SMP Muhammadiyah Tanjung</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Jl. Pendidikan No. 19, Kecamatan Tanjung, Indonesia.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold text-white mb-2">Layanan & Jam Kerja</h4>
+                    <p class="text-slate-400">Senin – Jumat: 07.00 – 15.00 WIB</p>
+                    <p class="text-slate-400 mt-1">Telepon: (0283) 123-4567</p>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold text-white mb-2">Tautan Resmi</h4>
+                    <ul class="space-y-1.5">
+                        <li><a href="https://forms.gle/GANTI_LINK_PPDB_ANDA" target="_blank" rel="noopener noreferrer" class="hover:text-emas transition-colors">Formulir PPDB Online</a></li>
+                        <li><a href="https://maps.google.com/?q=Kecamatan+Tanjung" target="_blank" rel="noopener noreferrer" class="hover:text-emas transition-colors">Lokasi di Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pt-6 text-center text-xs text-slate-500">
+                &copy; 2026 SMP Muhammadiyah Tanjung.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+    </script>
+</body>
+</html>
